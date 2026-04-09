@@ -17,6 +17,15 @@ Entrepreneurship activity is a leading signal for economic dynamism. This projec
 - `scikit-learn`
 - `jupyter`
 
+## Install project
+
+```
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+
 ## Repository Files
 
 - `bfs_monthly.csv`: Source data used for analysis.
