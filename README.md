@@ -20,10 +20,7 @@ Entrepreneurship activity is a leading signal for economic dynamism. This projec
 ## Repository Files
 
 - `bfs_monthly.csv`: Source data used for analysis.
-- `scope.md`: Project scope and deliverables guidance.
-- `requirements.md`: Rubric requirements for notebook/blog/readability.
 - `business_formation_analysis.ipynb`: Main CRISP-DM notebook with EDA, feature engineering, modeling, evaluation, and scenario prediction.
-- `blog.md`: Non-technical blog post for stakeholders.
 - `images/`: Notebook-generated visual assets used in analysis and blog.
 
 ## Summary of Results
